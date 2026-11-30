@@ -40,6 +40,24 @@ The classification model uses logistic regression to categorize carbon monoxide 
 
 The project generates a carbon monoxide distribution graph, a temperature-versus-carbon-monoxide scatterplot, and a classification confusion matrix. It also prints regression and classification performance metrics.
 
+## Data Visualizations
+
+The project includes several visualizations to help explain the air quality data and model performance.
+
+**Raw Data Visualization:** A time-series graph displays measured carbon monoxide levels over time and helps identify changes in pollution concentrations.
+
+**Feature Relationships:** A correlation heatmap displays relationships between environmental variables and pollution measurements.
+
+**Model Performance:** A predicted-versus-actual scatterplot evaluates the regression model, while a confusion matrix evaluates the classification model.
+
+**Feature Importance:** A horizontal bar chart compares standardized logistic regression coefficients to identify which environmental variables have the strongest influence on classification predictions.
+
+These visualizations make the dataset and model results easier to understand and interpret.
+
+## Limitations
+
+Missing measurements in the cleaned dataset were replaced using median values before splitting the data. This may affect model evaluation. The high and low pollution categories are defined for this project and do not represent official air quality safety standards.
+
 ## Conclusion
 
 This project demonstrates how Python can be used to analyze real-world data and build predictive models. The results help show relationships between environmental measurements and air pollution.
